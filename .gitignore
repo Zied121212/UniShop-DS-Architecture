@@ -1,0 +1,10 @@
+target/
+*.class
+*.log
+*.iml
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+camunda-h2-database*
